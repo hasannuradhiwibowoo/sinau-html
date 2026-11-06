@@ -1,5 +1,6 @@
 <html>
 <head>
+    <link rel="stylesheet" href="../css/style.css">
     <title>Data Barang</title>
 </head>
 <body>
@@ -23,6 +24,9 @@
                     <?php
                     include "koneksi.php";
                     $data = mysqli_query($koneksi, "select * from barang");
+                    if (!$data) {
+                        die("Query barang gagal: " . mysqli_error($koneksi));
+                    }
                     while ($tampil = mysqli_fetch_array($data)) {
                     ?>
                     <tr>
@@ -30,6 +34,7 @@
                         <td><?php echo $tampil['nama_barang']; ?></td>
                         <td><?php echo $tampil['harga']; ?></td>
                         <td><?php echo $tampil['stok']; ?></td>
+                        <td><a href="barang-edit.php?id=<?php echo $tampil['id_barang']; ?>">Edit</a></td>
                     </tr>
                     <?php } ?>
                 </table>
@@ -43,3 +48,4 @@
     </table>
 </body>
 </html>
+

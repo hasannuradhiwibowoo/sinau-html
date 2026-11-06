@@ -1,5 +1,6 @@
 <html>
 <head>
+    <link rel="stylesheet" href="../css/style.css">
     <title>Data Transaksi</title>
 </head>
 <body>
@@ -16,11 +17,11 @@
                 <table>
                     <tr>
                         <th>ID Transaksi</th>
-                        <th>Tanggal</th>
-                        <th>Barang</th>
-                        <th>Pegawai</th>
-                        <th>Jumlah</th>
-                        <th>Total</th>
+                        <th>ID Barang</th>
+                        <th>harga</th>
+                        <th>Qty</th>
+                        <th>Harga Total</th>
+                        <th>nip</th>
                     </tr>
                     <?php
                     include "koneksi.php";
@@ -29,11 +30,11 @@
                     ?>
                     <tr>
                         <td><?php echo $tampil['id_transaksi']; ?></td>
-                        <td><?php echo $tampil['tanggal']; ?></td>
                         <td><?php echo $tampil['id_barang']; ?></td>
-                        <td><?php echo $tampil['id_pegawai']; ?></td>
-                        <td><?php echo $tampil['jumlah']; ?></td>
-                        <td><?php echo number_format($tampil['total'], 0, ',', '.'); ?></td>
+                        <td><?php echo $tampil['harga']; ?></td>
+                        <td><?php echo $tampil['qty']; ?></td>
+                        <td><?php echo $tampil['harga_total']; ?></td>
+                        <td><?php echo $tampil['nip']; ?></td>
                     </tr>
                     <?php } ?>
                 </table>
@@ -47,3 +48,4 @@
     </table>
 </body>
 </html>
+

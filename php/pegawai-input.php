@@ -1,3 +1,7 @@
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
 <html>
    <form action="pegawai-input-aksi.php" method="post">
         <table border="1">
@@ -18,12 +22,12 @@
                 <td><input type="text" name="username"></td>
             </tr>
             <tr>
-                <td>No Telepon</td>
-                <td></td><input type="text" name="telepon" inputmode="numeric"></td>
+                <td>Password</td>
+                <td><input type="password" name="password"></td>
             </tr>
             <tr>
                 <td></td>
-                <td><input type="submit" value="Simpan"></td>
+                <td><input type="submit" value="Simpan"><a href="pegawai.php"> Kembali</a></td>
             </tr>
         </table>
 </html>

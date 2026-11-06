@@ -1,5 +1,6 @@
 <html>
 <head>
+    <link rel="stylesheet" href="../css/style.css">
     <title>Data Pegawai</title>
 </head>
 <body>
@@ -13,12 +14,13 @@
             <?php include "sidebar.php"; ?>
             <td>
                 <a href="pegawai-input.php">+ Tambah Pegawai</a>
-                <table>
+                <table border="1">
                     <tr>
-                        <th>ID Pegawai</th>
+                        <th>NIP</th>
                         <th>Nama Pegawai</th>
                         <th>Alamat</th>
-                        <th>Telepon</th>
+                        <th>Username</th>
+                        <th>Password</th>
                     </tr>
                     <?php
                     include "koneksi.php";
@@ -26,10 +28,11 @@
                     while ($tampil = mysqli_fetch_array($data)) {
                     ?>
                     <tr>
-                        <td><?php echo $tampil['id_pegawai']; ?></td>
-                        <td><?php echo $tampil['nama_pegawai']; ?></td>
+                        <td><?php echo $tampil['nip']; ?></td>
+                        <td><?php echo $tampil['nama']; ?></td>
                         <td><?php echo $tampil['alamat']; ?></td>
-                        <td><?php echo $tampil['telepon']; ?></td>
+                        <td><?php echo $tampil['username']; ?></td>
+                        <td><?php echo $tampil['password']; ?></td>
                     </tr>
                     <?php } ?>
                 </table>
@@ -43,3 +46,4 @@
     </table>
 </body>
 </html>
+

@@ -7,6 +7,7 @@ $transaksi = mysqli_fetch_array(mysqli_query($koneksi, "SELECT COUNT(*) AS total
 
 <html>
 <head>
+    <link rel="stylesheet" href="../css/style.css">
     <title>Dashboard Toko</title>
 </head>
 <body>
@@ -33,3 +34,4 @@ $transaksi = mysqli_fetch_array(mysqli_query($koneksi, "SELECT COUNT(*) AS total
     </table>
 </body>
 </html>
+

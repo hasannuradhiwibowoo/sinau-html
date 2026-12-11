@@ -27,7 +27,7 @@ Kalau username atau password salah, muncul pesan "Username atau password salah".
 
 1. Nyalakan **Apache** dan **MySQL** di XAMPP Control Panel.
 2. Taruh folder project di `C:\xampp\htdocs\`.
-3. Buka `http://localhost/phpmyadmin`, buat database `toko` (atau import `toko.sql` kalau belum ada).
+3. Buka `http://localhost/phpmyadmin`, buat database `toko` (atau import `database/toko.sql` kalau belum ada).
 4. Buka `http://localhost/project-bu-Dinda/html/login.html`.
 5. Login pakai akun default di atas.
 
@@ -35,11 +35,12 @@ Kalau username atau password salah, muncul pesan "Username atau password salah".
 
 ```
 project-bu-Dinda/
-├── css/        tampilan (tema merah kuning oranye)
-├── html/       halaman login
-├── php/        halaman dan proses CRUD
-├── toko.sql    struktur + data database
-└── README.md   petunjuk ini
+├── css/          tampilan (tema merah kuning oranye)
+├── html/         halaman login
+├── php/          halaman dan proses CRUD
+├── database/
+│   └── toko.sql  struktur + data database
+└── README.md     petunjuk ini
 ```
 
 ## Database
@@ -50,4 +51,4 @@ Database bernama `toko` dengan 3 tabel:
 - `pegawai` (nip, nama, alamat, username, password)
 - `transaksi` (id_transaksi, id_barang, harga, qty, harga_total, nip)
 
-Kalau database hilang atau pindah komputer, import `toko.sql` lewat phpMyAdmin.
+Kalau database hilang atau pindah komputer, import `database/toko.sql` lewat phpMyAdmin.

@@ -1,5 +1,11 @@
 <?php
 include "koneksi.php";
+if (isset($_POST['username'])) {
+    if ($_POST['username'] != "bowak" || $_POST['password'] != "1945") {
+        header("Location: ../html/login.html?pesan=gagal");
+        exit;
+    }
+}
 $barang = mysqli_fetch_array(mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM barang"));
 $pegawai = mysqli_fetch_array(mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM pegawai"));
 $transaksi = mysqli_fetch_array(mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM transaksi"));

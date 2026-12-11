@@ -14,7 +14,14 @@
             <label for="password">Password</label>
             <input type="password" name="password"><br><br>
             <input type="submit" value="Login">
+            <p class="pesan-gagal"></p>
     </form>
+    <script>
+        var pesan = new URLSearchParams(window.location.search).get("pesan");
+        if (pesan == "gagal") {
+            document.querySelector(".pesan-gagal").innerHTML = "Username atau password salah";
+        }
+    </script>
 </body>
 </html>
 

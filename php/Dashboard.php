@@ -19,7 +19,7 @@ $transaksi = mysqli_fetch_array(mysqli_query($koneksi, "SELECT COUNT(*) AS total
         </tr>
         <tr>
             <?php include "sidebar.php"; ?>
-            <td>
+            <td class="konten">
                 <h3>Selamat Datang</h3>
                 <p>Jumlah data barang: <?php echo $barang['total']; ?></p>
                 <p>Jumlah data pegawai: <?php echo $pegawai['total']; ?></p>

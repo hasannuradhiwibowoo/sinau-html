@@ -12,7 +12,7 @@
         </tr>
         <tr>
             <?php include "sidebar.php"; ?>
-            <td>
+            <td class="konten">
                 <a href="barang-input.php">+ Tambah Barang</a>
                 <table border="1">
                     <tr>
@@ -34,7 +34,10 @@
                         <td><?php echo $tampil['nama_barang']; ?></td>
                         <td><?php echo $tampil['harga']; ?></td>
                         <td><?php echo $tampil['stok']; ?></td>
-                        <td><a href="barang-edit.php?id=<?php echo $tampil['id_barang']; ?>">Edit</a></td>
+                        <td>
+                            <a href="barang-edit.php?id=<?php echo $tampil['id_barang']; ?>">Edit</a>
+                            <a href="barang-hapus.php?id=<?php echo $tampil['id_barang']; ?>">Hapus</a>
+                        </td>
                     </tr>
                     <?php } ?>
                 </table>

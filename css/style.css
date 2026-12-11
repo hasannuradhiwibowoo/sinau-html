@@ -1,58 +1,270 @@
+/* Tampilan toko - nuansa merah / kuning / oranye */
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    padding: 24px;
-    background: #f4f6f8;
-    color: #263238;
-    font-family: Arial, sans-serif;
+    padding: 0;
+    background: #f1f1f1;
+    color: #2b2b2b;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
 }
 
-h2, h3 {
-    color: #234b6b;
+h2 {
+    margin: 0 0 12px;
+    color: #b3141c;
+    font-size: 22px;
 }
 
-table {
-    border-collapse: collapse;
-    margin: 12px 0;
-    background: #fff;
+h3 {
+    margin: 0 0 10px;
+    color: #b3141c;
+    font-size: 18px;
 }
 
-td, th {
-    padding: 9px 12px;
-    border: 1px solid #d5dce2;
-    text-align: left;
-}
-
-th {
-    background: #e8f0f6;
-}
-
-input {
-    padding: 8px;
-    margin: 4px 0;
-    border: 1px solid #b8c4cc;
-    border-radius: 4px;
-}
-
-input[type="submit"] {
-    background: #2f6f9f;
-    color: #fff;
-    border: 0;
-    cursor: pointer;
+p {
+    margin: 6px 0;
 }
 
 a {
-    color: #216a9b;
+    color: #c8102e;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible,
+input:focus,
+button:focus-visible {
+    outline: 2px solid #f57c00;
+    outline-offset: 2px;
+}
+
+/* ===== Kerangka halaman (tabel layout) ===== */
+
+body > table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+body > table > tbody > tr > td {
+    vertical-align: top;
+}
+
+/* baris judul atas */
+body > table > tbody > tr:first-child > td {
+    background: #c8102e;
+    padding: 14px 22px;
+    border-bottom: 4px solid #ffd200;
+}
+
+body > table > tbody > tr:first-child h2 {
+    margin: 0;
+    color: #ffffff;
+}
+
+/* baris footer */
+body > table > tbody > tr:last-child > td {
+    background: #2b2b2b;
+    color: #ffd200;
+    padding: 10px 22px;
+    font-size: 13px;
+}
+
+body > table > tbody > tr:last-child p {
+    margin: 0;
+}
+
+td.sidebar {
+    width: 200px;
+    padding: 16px;
+    background: #ffffff;
+    border-right: 3px solid #f57c00;
+}
+
+td.konten {
+    padding: 22px;
+}
+
+/* ===== Menu samping ===== */
+
+td.sidebar h3 {
+    border-bottom: 2px solid #ffd200;
+    padding-bottom: 8px;
+}
+
+td.sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+td.sidebar li {
+    margin: 0 0 6px;
+}
+
+td.sidebar a {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 4px;
+    color: #2b2b2b;
+}
+
+td.sidebar a:hover {
+    background: #fdece0;
+    color: #c8102e;
+    text-decoration: none;
+}
+
+/* ===== Tabel data ===== */
+
+td.konten table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    background: #ffffff;
+}
+
+td.konten table th {
+    background: #c8102e;
+    color: #ffffff;
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid #a70d26;
+}
+
+td.konten table td {
+    padding: 9px 12px;
+    border: 1px solid #e2e2e2;
+}
+
+td.konten table tr:nth-child(even) td {
+    background: #fafafa;
+}
+
+td.konten table tr:hover td {
+    background: #fdece0;
+}
+
+td.konten table td a {
     margin-right: 8px;
+    font-weight: bold;
 }
 
-ul {
-    padding-left: 20px;
+/* tombol tambah data */
+td.konten > a {
+    display: inline-block;
+    background: #f57c00;
+    color: #ffffff;
+    padding: 8px 14px;
+    border-radius: 4px;
+    margin-bottom: 4px;
 }
 
-li {
-    margin: 8px 0;
+td.konten > a:hover {
+    background: #c8102e;
+    text-decoration: none;
+}
+
+/* ===== Form ===== */
+
+form table {
+    border-collapse: collapse;
+    margin: 12px 0;
+}
+
+form table td {
+    padding: 6px 10px 6px 0;
+    border: 0;
+}
+
+form label {
+    color: #444444;
+}
+
+input {
+    padding: 9px 10px;
+    margin: 4px 0;
+    border: 1px solid #b8c4cc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #ffffff;
+}
+
+input:focus {
+    border-color: #f57c00;
+}
+
+input[type="submit"] {
+    background: #c8102e;
+    color: #ffffff;
+    border: 0;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #a70d26;
+}
+
+/* ===== Halaman login ===== */
+
+form.login {
+    width: 320px;
+    max-width: 90%;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 24px;
+    border-top: 5px solid #c8102e;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+form.login h2 {
+    text-align: center;
+}
+
+form.login input[type="text"],
+form.login input[type="password"] {
+    width: 100%;
+}
+
+form.login input[type="submit"] {
+    width: 100%;
+    font-size: 16px;
+}
+
+/* ===== Layar kecil ===== */
+
+@media (max-width: 720px) {
+    td.sidebar,
+    td.konten {
+        display: block;
+        width: auto;
+    }
+
+    td.sidebar {
+        border-right: 0;
+        border-bottom: 3px solid #f57c00;
+    }
+
+    td.konten table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    input[type="submit"],
+    td.konten > a {
+        min-height: 44px;
+    }
 }

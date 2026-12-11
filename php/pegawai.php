@@ -12,7 +12,7 @@
         </tr>
         <tr>
             <?php include "sidebar.php"; ?>
-            <td>
+            <td class="konten">
                 <a href="pegawai-input.php">+ Tambah Pegawai</a>
                 <table border="1">
                     <tr>
@@ -21,6 +21,7 @@
                         <th>Alamat</th>
                         <th>Username</th>
                         <th>Password</th>
+                        <th>Aksi</th>
                     </tr>
                     <?php
                     include "koneksi.php";
@@ -33,6 +34,10 @@
                         <td><?php echo $tampil['alamat']; ?></td>
                         <td><?php echo $tampil['username']; ?></td>
                         <td><?php echo $tampil['password']; ?></td>
+                        <td>
+                            <a href="pegawai-edit.php?id=<?php echo $tampil['nip']; ?>">Edit</a>
+                            <a href="pegawai-hapus.php?id=<?php echo $tampil['nip']; ?>">Hapus</a>
+                        </td>
                     </tr>
                     <?php } ?>
                 </table>

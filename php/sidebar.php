@@ -1,7 +1,7 @@
 <?php
 $current_page = basename($_SERVER['PHP_SELF']);
 ?>
-<td>
+<td class="sidebar">
     <h3>Menu</h3>
     <ul>
         <li>

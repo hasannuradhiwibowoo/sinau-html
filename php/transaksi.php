@@ -12,9 +12,9 @@
         </tr>
         <tr>
             <?php include "sidebar.php"; ?>
-            <td>
+            <td class="konten">
                 <a href="transaksi-input.php">+ Tambah Transaksi</a>
-                <table>
+                <table border="1">
                     <tr>
                         <th>ID Transaksi</th>
                         <th>ID Barang</th>
@@ -22,6 +22,7 @@
                         <th>Qty</th>
                         <th>Harga Total</th>
                         <th>nip</th>
+                        <th>Aksi</th>
                     </tr>
                     <?php
                     include "koneksi.php";
@@ -35,6 +36,10 @@
                         <td><?php echo $tampil['qty']; ?></td>
                         <td><?php echo $tampil['harga_total']; ?></td>
                         <td><?php echo $tampil['nip']; ?></td>
+                        <td>
+                            <a href="transaksi-edit.php?id=<?php echo $tampil['id_transaksi']; ?>">Edit</a>
+                            <a href="transaksi-hapus.php?id=<?php echo $tampil['id_transaksi']; ?>">Hapus</a>
+                        </td>
                     </tr>
                     <?php } ?>
                 </table>
